@@ -1,0 +1,8 @@
+Baseline Model,Paradigm,OOS Months,Forward OOS RMSE (Frobenius)
+"DCC-GARCH(1,1)",Dynamic-Corr GARCH (Engle 2002),197,0.003725438691276982
+"CCC-GARCH(1,1)",Constant-Corr GARCH,197,0.003762120634425426
+EWMA (Lambda=0.94),RiskMetrics EWMA,197,0.004046156561744072
+Ledoit-Wolf Shrinkage,Statistical Regularization,197,0.004459483105509804
+Sample Covariance,Statistical Baseline,197,0.0044709788050116914
+PCA Factor (k=3),Statistical Factor (3),197,0.004501408341716254
+PCA Factor (k=5),Statistical Factor (5),197,0.004524633714569935

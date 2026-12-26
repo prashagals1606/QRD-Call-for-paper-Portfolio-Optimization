@@ -1,0 +1,84 @@
+{
+  "python": "3.13.9",
+  "system": "Windows-11-10.0.26300-SP0",
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "statsmodels": "0.14.5",
+    "arch": "8.0.0",
+    "numba": "0.62.1",
+    "torch": "2.13.0",
+    "xgboost": "3.3.0",
+    "shap": "0.52.0",
+    "yfinance": "1.5.1",
+    "pandas-datareader": "0.11.1",
+    "matplotlib": "3.10.6"
+  },
+  "data": {
+    "source": "Yahoo Finance and FRED (public data)",
+    "first_day": "2005-01-04",
+    "last_day": "2026-06-29",
+    "assets": [
+      "AAPL",
+      "AMZN",
+      "BRK-B",
+      "CAT",
+      "JNJ",
+      "JPM",
+      "MSFT",
+      "NEE",
+      "NVDA",
+      "PG",
+      "PLD",
+      "XOM",
+      "IEF",
+      "LQD",
+      "TLT",
+      "GLD",
+      "EURUSD=X",
+      "USDJPY=X",
+      "VNQ"
+    ],
+    "fx_repairs": {
+      "EURUSD=X": [
+        "2008-01-08",
+        "2008-02-08",
+        "2008-09-08",
+        "2008-10-08",
+        "2008-12-08"
+      ],
+      "USDJPY=X": [
+        "2008-04-08",
+        "2008-05-08",
+        "2008-10-08",
+        "2008-12-08",
+        "2010-09-15",
+        "2013-04-04",
+        "2022-11-10",
+        "2022-12-20"
+      ]
+    }
+  },
+  "design": {
+    "test_months": 197,
+    "first_decision": "2010-01-04",
+    "last_decision": "2026-05-15",
+    "horizon_days": 21,
+    "network_seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "network_loss": "QLIKE",
+    "cost_bps": 10.0,
+    "tail_levels": [
+      "97.5%",
+      "99%"
+    ]
+  }
+}

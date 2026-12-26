@@ -1,0 +1,4 @@
+Baseline Model,Paradigm,Forward OOS RMSE (Frobenius)
+Sample Covariance,Statistical,0.0044709788050116914
+Ledoit-Wolf Shrinkage,Statistical Regularization,0.004459483105509804
+EWMA (Lambda=0.94),Econometric Baseline,0.004046156561744072
